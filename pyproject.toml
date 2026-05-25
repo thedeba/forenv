@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forenv"
+version = "1.0.0"
+description = "A secure environment variable manager with encryption support"
+authors = [{name = "Debashish Roy", email = "thedeba@icloud.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "cryptography>=41.0.0",
+    "python-dotenv>=1.0.0",
+    "click>=8.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+forenv = "forenv.cli.main:cli"
+
+[project.urls]
+Homepage = "https://github.com/thedeba/forenv"
